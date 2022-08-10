@@ -16,6 +16,9 @@ The next thing I tried is to convert the Jupyter notebook to an HTML file and ru
 
 However, you run into issues with interactivity for the plots with the county dropdowns. 
 
+### References
+[How to publish a Jupyter notebook online — using AWS in 10 minutes!](https://towardsdatascience.com/how-to-publish-a-jupyter-notebook-online-using-aws-in-10-minutes-7f87f2b0cc50#:~:text=%20How%20to%20publish%20a%20Jupyter%20notebook%20online,AWS%2C%20we%E2%80%99re%20going%20to%20use%20the...%20More%20)
+
 
 
 
