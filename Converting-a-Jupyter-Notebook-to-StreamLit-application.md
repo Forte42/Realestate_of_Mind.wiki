@@ -18,11 +18,11 @@ It appears that when you convert a Jupyter notebook to a Streamlit application, 
 ### Converting the Jupyter notebook to HTML 
 The next thing I tried is to convert the Jupyter notebook to an HTML file and run it on a web server.  This almost works as we want it to. 
 
-![](https://github.com/Forte42/Real-Real-Estate/blob/9-host-jupyter-notebook-in-the-cloud-formerly-make-webpage/docs/images/jupyter_convert_html_2.jpg)
+![](https://github.com/Forte42/Real-Real-Estate/blob/9-host-jupyter-notebook-in-the-cloud-formerly-make-webpage/docs/images/jupyter_convert_html_1.jpg)
 
 However, you run into issues with interactivity for the plots with the county dropdowns. 
 
-![](https://github.com/Forte42/Real-Real-Estate/blob/9-host-jupyter-notebook-in-the-cloud-formerly-make-webpage/docs/images/jupyter_convert_html_1.jpg)
+![](https://github.com/Forte42/Real-Real-Estate/blob/9-host-jupyter-notebook-in-the-cloud-formerly-make-webpage/docs/images/jupyter_convert_html_2.jpg)
 
 ### References
 [How to publish a Jupyter notebook online — using AWS in 10 minutes!](https://towardsdatascience.com/how-to-publish-a-jupyter-notebook-online-using-aws-in-10-minutes-7f87f2b0cc50#:~:text=%20How%20to%20publish%20a%20Jupyter%20notebook%20online,AWS%2C%20we%E2%80%99re%20going%20to%20use%20the...%20More%20)
